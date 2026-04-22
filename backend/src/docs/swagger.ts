@@ -5,7 +5,10 @@ export const swaggerSpec = {
     version: "1.0.0",
     description: "Auth + RBAC + Task CRUD API"
   },
-  servers: [{ url: "http://localhost:5000/api/v1" }],
+  servers: [
+    { url: "https://primetrade-ai-a703.onrender.com/api/v1", description: "Production Server" },
+    { url: "http://localhost:5000/api/v1", description: "Local Development Server" }
+  ],
   components: {
     securitySchemes: {
       bearerAuth: {

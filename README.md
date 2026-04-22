@@ -1,4 +1,12 @@
+# Primetrade.ai Backend Developer Internship Assignment
+
 A full-stack task management application built to demonstrate backend engineering skills: modular API design, JWT authentication, role-based access control, validation, documentation, and a simple frontend to exercise the API. It satisfies all core requirements, including a Scalable REST API with Authentication, Role-Based Access Control (RBAC), CRUD operations, and a supportive frontend UI.
+
+## 🌐 Live Demo
+
+- **Frontend (UI):** [https://primetrade-ai-7vrz.vercel.app](https://primetrade-ai-7vrz.vercel.app)
+- **Backend (API):** [https://primetrade-ai-a703.onrender.com/api/v1](https://primetrade-ai-a703.onrender.com/api/v1)
+- **Swagger Documentation:** [https://primetrade-ai-a703.onrender.com/api/v1/docs](https://primetrade-ai-a703.onrender.com/api/v1/docs)
 
 ### 🏆 Evaluation Criteria Checklist
 

@@ -5,8 +5,8 @@ const ONE_DAY_MS = 24 * 60 * 60 * 1000;
 
 const baseCookieOptions = {
   httpOnly: true,
-  sameSite: "lax" as const,
-  secure: env.COOKIE_SECURE,
+  sameSite: (env.NODE_ENV === "production" ? "none" : "lax") as "none" | "lax" | "strict",
+  secure: env.NODE_ENV === "production" || env.COOKIE_SECURE,
   maxAge: ONE_DAY_MS
 };
 
